@@ -1,0 +1,60 @@
+{
+  "model": "bilstm",
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "classification_report": {
+    "Negative": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 294.0
+    },
+    "Neutral": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 196.0
+    },
+    "Positive": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 510.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1000.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1000.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      294,
+      0,
+      0
+    ],
+    [
+      0,
+      196,
+      0
+    ],
+    [
+      0,
+      0,
+      510
+    ]
+  ],
+  "labels": [
+    "Negative",
+    "Neutral",
+    "Positive"
+  ]
+}

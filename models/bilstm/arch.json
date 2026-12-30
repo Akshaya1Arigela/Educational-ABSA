@@ -1,0 +1,13 @@
+{
+  "vocab_size": 30522,
+  "embed_dim": 128,
+  "hidden_dim": 128,
+  "output_dim": 3,
+  "dropout": 0.3,
+  "tokenizer": "bert-base-uncased",
+  "labels": [
+    "Negative",
+    "Neutral",
+    "Positive"
+  ]
+}

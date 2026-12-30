@@ -1,0 +1,24 @@
+# Backend (mirrors root requirements.txt, kept for convenience)
+# All pins ship prebuilt wheels for Python 3.14 / Windows - no compiler needed.
+
+# --- Backend ---
+fastapi==0.142.2
+uvicorn[standard]==0.54.0
+pydantic[email]==2.13.5
+pydantic-settings==2.15.0
+python-multipart==0.0.32
+python-jose[cryptography]==3.5.0
+httpx==0.28.1
+supabase==2.32.0
+python-dotenv==1.2.4
+
+# --- Data ---
+pandas==3.0.6
+numpy==2.5.3
+openpyxl==3.1.5
+
+# --- Testing ---
+pytest==9.1.1
+
+# Deep-learning deps moved to ../requirements-train.txt (optional, ~2 GB):
+#   pip install -r ../requirements-train.txt

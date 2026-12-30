@@ -1,0 +1,14 @@
+# EduConnect — optional training / notebook dependencies
+# Only needed to train or run the Bi-LSTM and BERT models. The web app itself runs
+# on requirements.txt alone (lexicon fallback model).
+#
+#   pip install -r requirements-train.txt
+#
+# NOTE: torch is a ~2 GB download. Every pin below ships a prebuilt
+# Windows + Python 3.14 wheel, so no compiler is required.
+
+torch==2.14.1
+transformers==5.18.0
+scikit-learn==1.9.1
+matplotlib==3.11.2
+accelerate>=1.1.0   # required by transformers Trainer

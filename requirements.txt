@@ -1,0 +1,26 @@
+# EduConnect - runtime + test dependencies
+# Every pin below ships a prebuilt wheel for Python 3.14 / Windows, so
+# `pip install` never needs a C/Rust compiler. Verified on Python 3.14.6.
+
+# --- Backend ---
+fastapi==0.142.2
+uvicorn[standard]==0.54.0
+pydantic[email]==2.13.5
+pydantic-settings==2.15.0
+python-multipart==0.0.32
+python-jose[cryptography]==3.5.0
+httpx==0.28.1
+supabase==2.32.0
+python-dotenv==1.2.4
+
+# --- Data ---
+pandas==3.0.6
+numpy==2.5.3
+openpyxl==3.1.5
+
+# --- Testing ---
+pytest==9.1.1
+
+# Model training extras (torch, transformers, sklearn, matplotlib) are
+# optional - the app runs fine on the lexicon fallback without them:
+#   pip install -r requirements-train.txt

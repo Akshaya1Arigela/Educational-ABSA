@@ -1,0 +1,10 @@
+aspect_id,aspect,description
+A01,Faculty,"Teaching staff, professors, mentoring and faculty interaction."
+A02,Academics,"Curriculum, courses, examinations and academic learning."
+A03,Placements,"Recruitment, internships, career services and placement support."
+A04,Infrastructure,"Classrooms, laboratories, campus buildings and academic facilities."
+A05,Hostel,"Student accommodation, rooms, maintenance and hostel environment."
+A06,Campus Life,"Clubs, events, extracurricular activities and student environment."
+A07,Canteen,"Food services, canteen facilities, variety and affordability."
+A08,Transportation,"Campus buses, connectivity and commuting convenience."
+A09,Fees,"Tuition fees, scholarships, financial assistance and additional charges."
